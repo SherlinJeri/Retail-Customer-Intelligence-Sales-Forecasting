@@ -1,0 +1,23 @@
+region,total_sales,total_profit
+"Western Europe",1038060.00,130988.00
+Oceania,883052.00,134996.00
+"Southern Asia",821708.00,149988.00
+"Eastern Asia",774196.00,151524.00
+"Southeastern Asia",589212.00,42188.00
+"Central America",563720.00,86852.00
+"Northern Europe",415468.00,94132.00
+"Southern Europe",377676.00,82192.00
+"South America",258136.00,30848.00
+"Eastern Europe",182600.00,48864.00
+"Central Africa",135212.00,38644.00
+"Western Asia",133196.00,21032.00
+Caribbean,122952.00,21832.00
+"North Africa",105040.00,29644.00
+"Southern Africa",89032.00,19488.00
+"Eastern Africa",69532.00,17188.00
+"Central US",68644.00,22680.00
+"Western US",66776.00,9744.00
+"Western Africa",61896.00,5104.00
+"Eastern US",48884.00,10104.00
+"Southern US",33376.00,5504.00
+Canada,3536.00,844.00
